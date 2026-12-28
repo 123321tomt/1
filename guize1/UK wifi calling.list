@@ -1,11 +1,16 @@
+payload:
+  # 日志实测命中（优先置顶）
+  - DOMAIN,epdg.epc.mnc030.mcc234.pub.3gppnetwork.org
+  - DOMAIN,epdg.epc.mnc033.mcc234.pub.3gppnetwork.org
 
+  # 3GPP 通用后缀兜底
   - DOMAIN-SUFFIX,mcc234.pub.3gppnetwork.org
   - DOMAIN-SUFFIX,mcc235.pub.3gppnetwork.org
   - DOMAIN-SUFFIX,pub.3gppnetwork.org
-  - DOMAIN,epdg.epc.mnc030.mcc234.pub.3gppnetwork.org
+
+  # 英国主流运营商/MVNO ePDG 域名
   - DOMAIN,epdg.epc.mnc031.mcc234.pub.3gppnetwork.org
   - DOMAIN,epdg.epc.mnc032.mcc234.pub.3gppnetwork.org
-  - DOMAIN,epdg.epc.mnc033.mcc234.pub.3gppnetwork.org
   - DOMAIN,epdg.epc.mnc034.mcc234.pub.3gppnetwork.org
   - DOMAIN,epdg.epc.mnc071.mcc234.pub.3gppnetwork.org
   - DOMAIN,epdg.epc.mnc010.mcc234.pub.3gppnetwork.org
@@ -21,42 +26,30 @@
   - DOMAIN,epdg.epc.mnc053.mcc234.pub.3gppnetwork.org
   - DOMAIN,epdg.epc.mnc058.mcc234.pub.3gppnetwork.org
   - DOMAIN,epdg.epc.mnc087.mcc234.pub.3gppnetwork.org
-  - IP-CIDR,31.94.76.1/32,no-resolve
-  - IP-CIDR,31.94.76.2/32,no-resolve
-  - IP-CIDR,31.94.76.5/32,no-resolve
-  - IP-CIDR,31.94.76.6/32,no-resolve
-  - IP-CIDR,31.94.76.9/32,no-resolve
-  - IP-CIDR,31.94.76.10/32,no-resolve
-  - IP-CIDR,87.194.8.8/32,no-resolve
-  - IP-CIDR,87.194.9.8/32,no-resolve
-  - IP-CIDR,87.194.88.8/32,no-resolve
-  - IP-CIDR,87.194.89.8/32,no-resolve
-  - IP-CIDR,148.252.188.96/32,no-resolve
-  - IP-CIDR,88.82.11.208/32,no-resolve
-  - IP-CIDR,88.82.11.221/32,no-resolve
-  - IP-CIDR,185.153.236.96/32,no-resolve
-  - IP-CIDR,185.153.236.97/32,no-resolve
-  - IP-CIDR,185.153.237.96/32,no-resolve
-  - IP-CIDR,185.153.237.97/32,no-resolve
-  - IP-CIDR,185.153.237.98/32,no-resolve
-  - IP-CIDR,185.153.237.99/32,no-resolve
-  - IP-CIDR,188.31.251.216/32,no-resolve
-  - IP-CIDR,185.110.178.76/32,no-resolve
-  - IP-CIDR,185.110.178.77/32,no-resolve
-  - IP-CIDR,185.110.178.140/32,no-resolve
-  - IP-CIDR,185.110.178.141/32,no-resolve
-  - IP-CIDR,212.30.15.204/32,no-resolve
-  - IP-CIDR,212.30.15.205/32,no-resolve
-  - IP-CIDR,80.0.253.2/32,no-resolve
-  - IP-CIDR,62.254.96.98/32,no-resolve
-  - IP-CIDR,83.216.32.116/32,no-resolve
-  - IP-CIDR,83.216.32.117/32,no-resolve
-  - IP-CIDR,83.216.33.116/32,no-resolve
-  - IP-CIDR,83.216.33.117/32,no-resolve
-  - IP-CIDR,37.18.128.254/32,no-resolve
-  - IP-CIDR,195.10.96.202/32,no-resolve
-  - IP-CIDR,195.10.99.202/32,no-resolve
-  - IP-CIDR,84.246.113.151/32,no-resolve
-  - IP-CIDR,84.246.115.151/32,no-resolve
+
+  # 网关 IP 段（no-resolve）
+  - IP-CIDR,31.94.76.0/24,no-resolve
+  - IP-CIDR,87.194.8.0/24,no-resolve
+  - IP-CIDR,87.194.9.0/24,no-resolve
+  - IP-CIDR,87.194.88.0/24,no-resolve
+  - IP-CIDR,87.194.89.0/24,no-resolve
+  - IP-CIDR,148.252.188.0/24,no-resolve
+  - IP-CIDR,88.82.11.0/24,no-resolve
+  - IP-CIDR,185.153.236.0/24,no-resolve
+  - IP-CIDR,185.153.237.0/24,no-resolve
+  - IP-CIDR,188.31.251.0/24,no-resolve
+  - IP-CIDR,185.110.178.0/24,no-resolve
+  - IP-CIDR,212.30.15.0/24,no-resolve
+  - IP-CIDR,80.0.253.0/24,no-resolve
+  - IP-CIDR,62.254.96.0/24,no-resolve
+  - IP-CIDR,83.216.32.0/24,no-resolve
+  - IP-CIDR,83.216.33.0/24,no-resolve
+  - IP-CIDR,37.18.128.0/24,no-resolve
+  - IP-CIDR,195.10.96.0/24,no-resolve
+  - IP-CIDR,195.10.99.0/24,no-resolve
+  - IP-CIDR,84.246.113.0/24,no-resolve
+  - IP-CIDR,84.246.115.0/24,no-resolve
+
+  # CTExcel UK
   - DOMAIN-SUFFIX,ctexcel.com
   - DOMAIN-SUFFIX,ctexcel.co.uk
