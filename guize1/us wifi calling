@@ -1,0 +1,25 @@
+# US Wi-Fi Calling Rules (T-Mobile Primary, Multi-Carrier Compatible)
+# Usage: Route to DIRECT (recommended for IPsec/VoWiFi stability) or dedicated US VoWiFi policy
+
+# --- T-Mobile (Primary / MCC 310, MNC 260) ---
+DOMAIN-SUFFIX,t-mobile.com
+DOMAIN-KEYWORD,epdg.epc.mnc260.mcc310
+DOMAIN,epdg.epc.mnc260.mcc310.pub.3gppnetwork.org
+DOMAIN,ss.epdg.epc.mnc260.mcc310.pub.3gppnetwork.org
+DOMAIN,crl.t-mobile.com
+IP-CIDR,208.54.0.0/16,no-resolve
+
+# --- AT&T (Compatibility) ---
+DOMAIN,epdg.epc.att.net
+DOMAIN,sentitlement2.mobile.att.net
+DOMAIN,vvm.mobile.att.net
+DOMAIN-SUFFIX,att.net
+
+# --- Verizon (Compatibility) ---
+DOMAIN,wo.vzwwo.com
+DOMAIN-SUFFIX,vzwwo.com
+
+# --- 3GPP / IMS Generic Fallback (MVNOs & Carrier Entitlement) ---
+DOMAIN-SUFFIX,3gppnetwork.org
+DOMAIN-KEYWORD,epdg
+DOMAIN-KEYWORD,ss.epdg
